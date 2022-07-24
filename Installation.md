@@ -1,24 +1,30 @@
 # Installation
 You can deploy this on Heroku
+
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/o7-Fire/NodeNsfwJSAPI)
-or alternatively, you can self host it yourself 
+
+or alternatively, you can self-host it yourself 
+
 Requirements: 
-at least Node.js 14.x.x
-Ubuntu ^18.04
-Debian ^9
-Cent-OS and FreeBSD supported, however, we dont cover this on documentation
-Windows is partially supported
+- at least Node.js 14.x.x
+- Ubuntu ^18.04
+- Debian ^9
+- Cent-OS and FreeBSD supported, however, we dont cover this on documentation
+- Windows is partially supported
+
 **but seriously, if you host this from windows, you deserve to go to hell.**
 
 Recommendations:
-AVX compatible CPU
-Redis server
-a domain
+- AVX compatible CPU
+- Redis server
+- A domain
 
 ## Step 1:
+
 Download node.js
 
-`curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+`curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -
+
 apt install -y nodejs
 `
 
