@@ -1,7 +1,9 @@
 # NodeNsfwJSAPI
 
 A project approved by 3 letter agency
+
 Adopted from:
+
 https://github.com/SashiDo/content-moderation-image-api
 
 https://github.com/infinitered/nsfwjs
