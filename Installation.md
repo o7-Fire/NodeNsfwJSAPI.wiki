@@ -12,13 +12,14 @@ Requirements:
 - Debian ^9
 - Cent-OS and FreeBSD supported, however, we dont cover this on documentation
 - Windows is partially supported
+- AVX compatible CPU
 
 **but seriously, if you host this from windows, you deserve to go to hell.**
 
 Recommendations:
-- AVX compatible CPU
 - Redis server
 - A domain
+- SSL
 
 ## Step 1:
 
