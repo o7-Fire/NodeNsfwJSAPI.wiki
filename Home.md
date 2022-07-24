@@ -2,11 +2,10 @@
 
 ## A project approved by 3 letter agency
 
-### Adopted from:
+Adopted from:
 
-### https://github.com/SashiDo/content-moderation-image-api
-
-### https://github.com/infinitered/nsfwjs
+- https://github.com/SashiDo/content-moderation-image-api
+- https://github.com/infinitered/nsfwjs
 
 ##  [Installation](https://github.com/o7-Fire/NodeNsfwJSAPI/wiki/Installation)
 
