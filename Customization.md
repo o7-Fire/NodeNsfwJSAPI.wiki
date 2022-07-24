@@ -4,14 +4,14 @@
 You can edit .env, for example values, check .env.example
 
 ## Options:
--###  PORT
+- ###  PORT
 
 Set the HTTP port.
--###  PORT_HTTPS
+- ###  PORT_HTTPS
 
 Set the HTTPS port.
 
--###  MAX_CACHE_SIZE
+- ###  MAX_CACHE_SIZE
 
 Set a limit to file size.
 
