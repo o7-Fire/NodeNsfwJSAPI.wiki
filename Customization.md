@@ -24,7 +24,7 @@ Add a requirement to authenticate when trying to access the API.
 Redis URL, format: `"redis[s]://[[username][:password]@][host][:port][/db-number]"`, e.g `'redis://alice:foobared@awesome.redis.server:6380'`
 - ###  REDIS_HOST
 
-Redis Host, e.g '127.0.0.1'
+Redis Host, default: '127.0.0.1'
 
 - ###  REDIS_PORT
 
