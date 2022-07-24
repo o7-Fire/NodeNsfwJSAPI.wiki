@@ -25,4 +25,15 @@ Download node.js
 
 `curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash - && apt install -y nodejs
 `
+## Step 2:
 
+Install Dependency
+
+`npm i`
+
+## Step 3:
+
+Run
+`npm start`
+
+Congratulations, you have a working NSFW detection API now
