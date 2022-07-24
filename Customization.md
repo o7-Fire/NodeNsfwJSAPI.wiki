@@ -4,36 +4,36 @@
 You can edit .env, for example values, check .env.example
 
 ## Options:
-- PORT
+-###  PORT
 
 Set the HTTP port.
-- PORT_HTTPS
+-###  PORT_HTTPS
 
 Set the HTTPS port.
 
-- MAX_CACHE_SIZE
+-###  MAX_CACHE_SIZE
 
 Set a limit to file size.
 
-- NODE_NSFW_KEY
+-###  NODE_NSFW_KEY
 
 Add a requirement to authenticate when trying to access the API.
 
-- REDIS_URL
+-###  REDIS_URL
 
 Redis URL format: "redis[s]://[[username][:password]@][host][:port][/db-number]", e.g 'redis://alice:foobared@awesome.redis.server:6380'
-- REDIS_HOST
+-###  REDIS_HOST
 
 Redis Host, e.g '127.0.0.1'
 
-- REDIS_PORT
+-###  REDIS_PORT
 
 Redis Port, default: 6379
 
-- REDIS_PASSWORD
+-###  REDIS_PASSWORD
 
 Redis Auth Password, default: null
 
-- REDIS_DB
+-###  REDIS_DB
 
 Redis Database
