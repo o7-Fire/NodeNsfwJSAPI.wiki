@@ -32,7 +32,7 @@ Redis Port, default: 6379
 
 - ###  REDIS_PASSWORD
 
-Redis Auth Password, default: null
+Redis Auth Password, default: foobared
 
 - ###  REDIS_DB
 
