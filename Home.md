@@ -10,6 +10,7 @@
 ## Documentation:
  - ### [Installation](https://github.com/o7-Fire/NodeNsfwJSAPI/wiki/Installation)
  - ### [Customization](https://github.com/o7-Fire/NodeNsfwJSAPI/wiki/Customization)
+ - ### [Open API Docs](https://nsfw-detector-o7.herokuapp.com/docs)
 
 ## Support:
 
