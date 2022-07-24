@@ -3,4 +3,4 @@
 
 You can edit .env
 
-Options:
+## Options:
