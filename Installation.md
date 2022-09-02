@@ -1,7 +1,6 @@
 # Installation
-You can deploy this on Heroku or Replit
+You can deploy this on Replit or [Yeet Hosting](https://yeet.ml/)
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/o7-Fire/NodeNsfwJSAPI)
 [![Run on Repl.it](https://repl.it/badge/github/o7-Fire/NodeNsfwJSAPI)](https://repl.it/github/o7-Fire/NodeNsfwJSAPI)
 
 or alternatively, you can self-host it yourself 
