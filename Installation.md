@@ -35,7 +35,7 @@ Download node.js
 
 ```bash
 curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash - && apt install -y nodejs
-`''
+```
 ## Step 2:
 
 Install Dependency
