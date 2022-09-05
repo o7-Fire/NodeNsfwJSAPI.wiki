@@ -27,8 +27,8 @@ Download the code
 git clone https://github.com/o7-Fire/NodeNsfwJSAPI.git
 cd NodeNsfwJSAPI
 ```
-or use `wget` and 'unzip'
-or use the 'docker' image
+- or use `wget` and `unzip`
+- or use the `docker` image
 ## Step 1:
 
 Download node.js
@@ -51,5 +51,5 @@ Run
 npm start
 ```
 
-Optional: configure `.env`
+- Optional: configure `.env`
 Congratulations, you have a working NSFW detection API now
