@@ -6,7 +6,7 @@ You can deploy this on Replit or [Yeet Hosting](https://yeet.ml/)
 or alternatively, you can self-host it yourself 
 
 Requirements: 
-- at least Node.js 14.x.x
+- at least Node.js ^12.x.x
 - Ubuntu ^18.04
 - Debian ^9
 - Cent-OS and FreeBSD supported, however, we dont cover this on documentation
@@ -27,22 +27,29 @@ Download the code
 git clone https://github.com/o7-Fire/NodeNsfwJSAPI.git
 cd NodeNsfwJSAPI
 ```
-
+or use `wget` and 'unzip'
+or use the 'docker' image
 ## Step 1:
 
 Download node.js
 
-`curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash - && apt install -y nodejs
-`
+```bash
+curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash - && apt install -y nodejs
+`''
 ## Step 2:
 
 Install Dependency
 
-`npm i`
+```
+npm i
+```
 
 ## Step 3:
 
 Run
-`npm start`
+```
+npm start
+```
 
+Optional: configure `.env`
 Congratulations, you have a working NSFW detection API now
