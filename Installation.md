@@ -20,6 +20,14 @@ Recommendations:
 - A domain
 - SSL
 
+## Step 0:
+Download the code
+
+```bash
+git clone https://github.com/o7-Fire/NodeNsfwJSAPI.git
+cd NodeNsfwJSAPI
+```
+
 ## Step 1:
 
 Download node.js
