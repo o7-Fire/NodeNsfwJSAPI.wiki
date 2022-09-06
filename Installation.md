@@ -52,4 +52,5 @@ npm start
 ```
 
 - Optional: configure `.env`
+
 Congratulations, you have a working NSFW detection API now
