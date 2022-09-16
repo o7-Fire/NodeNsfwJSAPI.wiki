@@ -52,3 +52,4 @@ Task CPU            : 2 vCPU (2048)
 ```
 Load balancer type  : Application Load Balancer
 ```
+2. Failed
