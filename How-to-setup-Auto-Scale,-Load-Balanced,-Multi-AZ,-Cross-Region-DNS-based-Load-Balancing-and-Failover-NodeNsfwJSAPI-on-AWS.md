@@ -4,6 +4,7 @@
 - Multi AZ
 - Cross Region DNS based Load Balancing 
 - Failover 
+- Container
 
 on NodeNsfwJSAPI  
 
