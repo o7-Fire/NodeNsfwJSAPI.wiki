@@ -2,6 +2,30 @@
 
 ###  A project approved by 3 letter agency
 
+
+## Quickstart
+
+### Docker
+
+```bash
+docker pull ghcr.io/o7-fire/node-nsfw-js-api:latest
+docker run ghcr.io/o7-fire/node-nsfw-js-api:latest
+```
+![image](https://user-images.githubusercontent.com/49940811/191653256-077e1b3f-0b86-4812-83c9-77cca1786f73.png)
+
+
+### NPM/Yarn
+
+```bash
+git clone https://github.com/o7-Fire/NodeNsfwJSAPI.git
+cd NodeNsfwJSAPI
+npm ci
+npm start
+```
+
+![image](https://user-images.githubusercontent.com/49940811/191653613-3ca40437-592e-4978-9814-444bd304152c.png)
+
+
 ##  Adopted from:
 
 - https://github.com/SashiDo/content-moderation-image-api
