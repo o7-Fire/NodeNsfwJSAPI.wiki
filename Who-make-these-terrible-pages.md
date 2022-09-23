@@ -1,0 +1,1 @@
+# To those who make these pages, you should go to hell
