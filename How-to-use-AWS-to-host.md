@@ -4,6 +4,7 @@
 - Multi AZ
 - Multi Region
 - Cross Region DNS based Load Balancing 
+- Anycast
 - Failover 
 - Container
 - Edge Compute
