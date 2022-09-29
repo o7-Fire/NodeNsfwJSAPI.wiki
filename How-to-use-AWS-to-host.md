@@ -5,6 +5,9 @@
 - Cross Region DNS based Load Balancing 
 - Failover 
 - Container
+- Edge Compute
+- Cluster Cache
+- Multi Region Cluster Cache
 
 on NodeNsfwJSAPI  
 
