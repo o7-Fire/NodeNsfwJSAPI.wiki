@@ -188,3 +188,6 @@ and as you can see 30ms... wait a minute the other side of the world latency is 
 holy sh*t did we just implement Multi-site active/active
 ![image](https://user-images.githubusercontent.com/49940811/193995901-757bd6cf-325b-432d-a7ef-c83a139ad02c.png)
 
+### Blue/Green Testing be like
+![image](https://user-images.githubusercontent.com/49940811/194030201-d58650d9-89a8-42e2-8c99-6d777df70406.png)
+
