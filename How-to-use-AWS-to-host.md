@@ -159,3 +159,30 @@ npm run start
 - Route traffic to Alias to Application and Classic Load Balancer select your region and the ELB endpoint
 
 ![image](https://user-images.githubusercontent.com/49940811/193961598-38c40dcd-4b6b-4721-9732-68a27ad9c10a.png)
+
+### Test your API (VERY OPTIONAL)
+![image](https://user-images.githubusercontent.com/49940811/193975074-b698c7a8-16b9-49f9-b9e5-c137e08363f0.png)
+
+and as you can see 30ms... wait a minute the other side of the world latency is 1 second this is just unacceptable
+
+## Multi-Region
+- Ok now deploy the template to other region
+- Setup global ElastiCache
+- bla bla bla
+- Setup Route 53 to latency mode
+- Now we test it 
+
+![image](https://user-images.githubusercontent.com/49940811/193991832-28bebb34-086a-4010-88a3-1bee7d8ce876.png)
+
+- I forgot ACM is not global
+- Issuing ACM....
+- Attach it to ELB
+- Gooo
+
+![image](https://user-images.githubusercontent.com/49940811/193992576-087af384-fced-4a4e-bb27-f7b3098827cc.png)
+
+- 4ms!!!!!!! that 2500% improvement.
+
+holy sh*t did we just implement Multi-site active/active
+![image](https://user-images.githubusercontent.com/49940811/193995901-757bd6cf-325b-432d-a7ef-c83a139ad02c.png)
+
