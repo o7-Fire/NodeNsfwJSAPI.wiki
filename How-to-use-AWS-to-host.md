@@ -23,7 +23,7 @@ on NodeNsfwJSAPI
 - AWS CLI
 - AWS CDK
 
-But first thoughts and prayers to author who browsing Reddit while CDK is deploying on second region (he burned his billing again)
+But first thoughts and prayers to author who browsing Reddit and forgot the CDK is deploying on second region (he burned his billing again)
 
 # Theory
 
