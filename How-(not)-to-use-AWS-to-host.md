@@ -24,7 +24,8 @@ on NodeNsfwJSAPI
 - AWS CDK
 
 But first thoughts and prayers to author who browsing Reddit and forgot the CDK is deploying on second region (he burned his billing again)
-![image](https://user-images.githubusercontent.com/49940811/194185661-1d752b65-b816-42f5-8704-6b46484ddba2.png)
+![image](https://user-images.githubusercontent.com/49940811/194221982-9fd824b1-e084-4c1c-b7be-2d881339a8a9.png)
+
 
 # Theory
 
