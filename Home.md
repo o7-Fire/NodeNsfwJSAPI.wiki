@@ -25,6 +25,11 @@ npm start
 
 ![image](https://user-images.githubusercontent.com/49940811/191653613-3ca40437-592e-4978-9814-444bd304152c.png)
 
+### Hosting
+- Alternatively you can use https://api.mindustry.me/ or run your own using our
+  sponsor [Yeet Hosting:tm:](https://mindustry.me/)
+- or try the AWS CDK: https://github.com/Itzbenz/node-nsfw-js-aws-cdk.git
+
 
 ##  Adopted from:
 
