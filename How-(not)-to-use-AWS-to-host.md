@@ -11,6 +11,7 @@
 - Cluster Cache
 - Multi Region Cluster Cache
 - 99.999999% Availability
+- 90% Saving
 - Backup & Restore
 
 on NodeNsfwJSAPI  
