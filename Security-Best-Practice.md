@@ -11,4 +11,6 @@
 - Innocent example `https://example.com/api/v3/classification/http://192.168.1.39/img/module_table_top.png`
 
 ### Solution
-- Firewall and Isolate your app
+- Specify `ALLOWED_HOST` manually
+- Blacklist server using `BLOCKED_HOST`
+- Or if you want to use `ALLOW_ALL_HOST` just firewall and isolate your app
