@@ -9,3 +9,6 @@
 
 - Imagine attacker request `http://supersecretserver.local/nuclear.php` this server is not exposed to internet, but thanks to your effort the attacker able to tunnel with this API 
 - Innocent example `https://example.com/api/v3/classification/http://192.168.1.39/img/module_table_top.png`
+
+### Solution
+- Firewall and Isolate your app
